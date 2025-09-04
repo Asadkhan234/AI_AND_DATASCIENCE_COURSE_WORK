@@ -1,0 +1,8 @@
+For Square Number
+The Square of a number 4 is : 16
+For Forth Number
+The Fourh of a number 12 is : 20736
+For Square Number
+The Square of a number 13 is : 169
+For Square Number
+The Square of a number 45 is : 2025

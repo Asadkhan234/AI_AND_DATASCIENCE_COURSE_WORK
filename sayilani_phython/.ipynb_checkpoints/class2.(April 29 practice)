@@ -1,0 +1,739 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "0c44b0c4-5ba2-40b1-a07e-a88e94eeed74",
+   "metadata": {},
+   "source": [
+    "# Print :\n",
+    "- print is a builtin function\n",
+    "- separated by commass\n",
+    "- print can print any valid value\n",
+    "- print cant take any value"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a4ad4876-3b22-4d54-8e99-e44a10b1b0b5",
+   "metadata": {},
+   "source": [
+    "# value \n",
+    "- value can be in a number form\n",
+    "- or value can be in a string form\n",
+    "- Number :\n",
+    "- Whole number : int (0,1,2,3) with out points \n",
+    "- Float number : float (0.1,0.2,0.3) And with points\n",
+    "- Text : str Any thing writen in quates is a string ('A'),(\"B\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "af5bc58f-76e9-4b83-a75b-a438844eeac0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "It is in a single coted String\n"
+     ]
+    }
+   ],
+   "source": [
+    "print('It is in a single coted String')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "a5a370b6-08d2-4988-b4b9-4c375ee3be9e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "It is in a double coted String\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"It is in a double coted String\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "011a625c-83d7-4cab-8c64-130c311e799a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "It is in a double triple coted String\n"
+     ]
+    }
+   ],
+   "source": [
+    "print('''It is in a single triple coted String''')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "8a8deb14-f062-47e9-804e-c7a4b15e885a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "It is in a double triple coted String\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"\"\"It is in a double triple coted String\"\"\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "9eb86179-719b-464b-ad28-6317092abdb0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "It is in a single coted String\n",
+      "It is in a double coted String\n",
+      "It is in a single triple coted String\n",
+      "It is in a double triple coted String\n"
+     ]
+    }
+   ],
+   "source": [
+    "print('It is in a single coted String')\n",
+    "print(\"It is in a double coted String\")\n",
+    "\n",
+    "\n",
+    "print('''It is in a single triple coted String''')\n",
+    "print(\"\"\"It is in a double triple coted String\"\"\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 41,
+   "id": "00b00c71-e89f-4407-a678-2a6761595890",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "It is in a single coted String\tIt is in a double coted String\tIt is in a single triple coted String\n",
+      "It is in a double triple coted String\n"
+     ]
+    }
+   ],
+   "source": [
+    "print('It is in a single coted String',end='\\t')\n",
+    "print(\"It is in a double coted String\",end='\\t')\n",
+    "\n",
+    "\n",
+    "print('''It is in a single triple coted String''')\n",
+    "print(\"\"\"It is in a double triple coted String\"\"\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 43,
+   "id": "2b0a954a-0ea4-4911-846e-c1bc40c524d8",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "unterminated string literal (detected at line 1) (808992091.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[1;36m  Cell \u001b[1;32mIn[43], line 1\u001b[1;36m\u001b[0m\n\u001b[1;33m    print ('My name is Asad\u001b[0m\n\u001b[1;37m           ^\u001b[0m\n\u001b[1;31mSyntaxError\u001b[0m\u001b[1;31m:\u001b[0m unterminated string literal (detected at line 1)\n"
+     ]
+    }
+   ],
+   "source": [
+    "print ('My name is Asad\n",
+    "khan')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "6f43f9c0-e8e8-4d5f-86eb-9bda43fecb94",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "unterminated string literal (detected at line 1) (27858426.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[1;36m  Cell \u001b[1;32mIn[17], line 1\u001b[1;36m\u001b[0m\n\u001b[1;33m    print (\"My name id Asad\u001b[0m\n\u001b[1;37m           ^\u001b[0m\n\u001b[1;31mSyntaxError\u001b[0m\u001b[1;31m:\u001b[0m unterminated string literal (detected at line 1)\n"
+     ]
+    }
+   ],
+   "source": [
+    "print (\"My name id Asad \n",
+    "khan\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "84b80996-3f8a-4a59-8790-c4110d9bafab",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "My name id Asad \n",
+      "khan\n"
+     ]
+    }
+   ],
+   "source": [
+    "print ('''My name id Asad \n",
+    "khan''')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "8ee2731b-182c-4c49-9895-7d65b01644d7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "My name id Asad \n",
+      "            khan\n"
+     ]
+    }
+   ],
+   "source": [
+    "print (\"\"\"My name id Asad \n",
+    "            khan\"\"\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 45,
+   "id": "b67d12f8-73b0-4c29-abc3-7aa3e9670983",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "32 43 22 44 33\n"
+     ]
+    }
+   ],
+   "source": [
+    "print (32,43,22,44,33)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 47,
+   "id": "be816a06-8528-43d8-bf3f-a9374fe3a779",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "I am 22 year .\n",
+      " Now i am doing bachelors from smiu\n"
+     ]
+    }
+   ],
+   "source": [
+    "print('I am 22 year .\\n Now i am doing bachelors from smiu')"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a620ba85-4f4a-4bdc-b84b-e0dc89c835b4",
+   "metadata": {},
+   "source": [
+    "#  Arethematic Operators:\n",
+    "- Add (+)\n",
+    "- Sub(-)\n",
+    "- Mul(*)\n",
+    "- Division(/)\n",
+    "- Divide(//)\n",
+    "- Power(**)\n",
+    "- modulus(%)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 50,
+   "id": "5e141784-72c5-4419-8f39-48eb836144e7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "50\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(25+25)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 52,
+   "id": "2d1347f6-6e01-4064-8386-d761eced6801",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "80"
+      ]
+     },
+     "execution_count": 52,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "40+40"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 54,
+   "id": "e2f1d41e-91c6-4881-98ce-274d9458b210",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "300"
+      ]
+     },
+     "execution_count": 54,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "8400-100"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 56,
+   "id": "1ed2495f-4e45-4220-94a6-f9a883a818bd",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "40"
+      ]
+     },
+     "execution_count": 56,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "20*2\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 58,
+   "id": "0d0fe5a3-9dc5-4d1f-9c58-727dcb341785",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "400"
+      ]
+     },
+     "execution_count": 58,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "20**2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 60,
+   "id": "9ce1c665-362d-4301-bf72-5f94a113683b",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "50.0"
+      ]
+     },
+     "execution_count": 60,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "100/2  "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 62,
+   "id": "81a43828-a3db-4bea-bfbf-52c07eb2b76c",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "50"
+      ]
+     },
+     "execution_count": 62,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "100//2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 64,
+   "id": "d82392f9-ca31-4339-a39a-6deb98281558",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "3125"
+      ]
+     },
+     "execution_count": 64,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "5**5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 66,
+   "id": "b1237d1b-5bde-48a6-b778-945584dfae20",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "4"
+      ]
+     },
+     "execution_count": 66,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "2**2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 68,
+   "id": "4b90e4b3-c11b-49cb-aefd-37601cdf4798",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "0"
+      ]
+     },
+     "execution_count": 68,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "10%5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 70,
+   "id": "fab638b4-bc1a-4149-a585-d2f28795fbd9",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "0"
+      ]
+     },
+     "execution_count": 70,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "100%10"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 72,
+   "id": "25a820f0-bda2-45f1-91db-f971293d1d3c",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "1"
+      ]
+     },
+     "execution_count": 72,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "10%3"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ce878ba3-2296-4153-adbe-12d806b43638",
+   "metadata": {},
+   "source": [
+    "# Logical operater : \n",
+    "- Or\n",
+    "- And\n",
+    "- not"
+   ]
+  },
+  {
+   "cell_type": "raw",
+   "id": "eb135287-5a86-435b-a0a4-2df0de5802aa",
+   "metadata": {},
+   "source": [
+    "In or operarer : If one ture so all the conditions are true.\n",
+    "\n",
+    "cmd 1        cmd2           res\n",
+    "true        true            true\n",
+    "true        false           true'\n",
+    "false       false            false"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 76,
+   "id": "c6b3c016-d2f9-4555-bde9-df7477c1c831",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "True"
+      ]
+     },
+     "execution_count": 76,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "(10>5) or (2<5)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 78,
+   "id": "cab0209c-83bc-403f-b552-8d018708de49",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "True"
+      ]
+     },
+     "execution_count": 78,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "(2 == 2)  or  (2!=2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 80,
+   "id": "98e1f062-0eed-4b2b-83cb-732fcdf3b340",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "False"
+      ]
+     },
+     "execution_count": 80,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "(5>10)  or  (9>10)"
+   ]
+  },
+  {
+   "cell_type": "raw",
+   "id": "893f58b3-2874-4faa-a1a7-72ce15b74be9",
+   "metadata": {},
+   "source": [
+    "In  And operater :   If one false so all the conditions are false.\n",
+    "\n",
+    "comd 1            comd2          result\n",
+    "true               true           true\n",
+    "true               false          false\n",
+    "false              false           false"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 94,
+   "id": "8024d5a5-d911-41fd-8472-68112e8c15c9",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "True"
+      ]
+     },
+     "execution_count": 94,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "(20-10 == 10) and (10!=9)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 96,
+   "id": "c20944a3-f38d-454b-ab47-97a4d01eae1d",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "False"
+      ]
+     },
+     "execution_count": 96,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "(40>20) and (30==20)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 98,
+   "id": "eb0daa65-34ad-421f-acb3-0e870a348cbb",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "False"
+      ]
+     },
+     "execution_count": 98,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "(9==10) and (10<9)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "43a75262-1de3-444b-825a-20d55a756e7b",
+   "metadata": {},
+   "source": [
+    "# Comparision operater\n",
+    "- > greater  than\n",
+    "- < less than\n",
+    "- >= greater than equal to\n",
+    "- <= less than equal to\n",
+    "- == equal equal to\n",
+    "- != not equal to"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "7b309cd6-832b-48b5-a67a-85dafc736e6b",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

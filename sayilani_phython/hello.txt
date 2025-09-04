@@ -1,0 +1,68 @@
+
+ Karachi City.
+ Lahore City.
+ Islamabad City.
+
+i am error
+war is in error
+Object-oriented programming is one of the
+most effective approaches to writing software.
+In object-oriented programming you
+write classes that represent real-world things
+and situations, and you create objects based on these
+classes. When you write a class, you define the general
+behavior that a whole category of objects can have.
+When you create individual objects from the class, each object is automatically
+equipped with the general behavior; you can then give each object
+whatever unique traits you desire. You’ll be amazed how well real-world
+situations can be modeled with object-oriented programming.
+Object-oriented programming is one of the
+most effective approaches to writing software.
+In object-oriented programming you
+write classes that represent real-world things
+and situations, and you create objects based on these
+classes. When you write a class, you define the general
+behavior that a whole category of objects can have.
+When you create individual objects from the class, each object is automatically
+equipped with the general behavior; you can then give each object
+whatever unique traits you desire. You’ll be amazed how well real-world
+situations can be modeled with object-oriented programming. 
+ 123456789
+ Object-oriented programming is one of the
+
+ In object-oriented programming you
+
+ situations can be modeled with object-oriented programming.
+
+ Object-oriented programming is one of the
+
+ In object-oriented programming you
+
+ situations can be modeled with object-oriented programming. 
+
+ 
+
+ Object-oriented programming is one of the
+
+ most effective approaches to writing software.
+
+ In object-oriented programming you
+
+ write classes that represent real-world things
+
+ and situations, and you create objects based on these
+
+ classes. When you write a class, you define the general
+
+ behavior that a whole category of objects can have.
+
+ When you create individual objects from the class, each object is automatically
+
+ equipped with the general behavior; you can then give each object
+
+ whatever unique traits you desire. You’ll be amazed how well real-world
+
+ situations can be modeled with object-oriented programming. 
+
+  123456789
+ --Append--
